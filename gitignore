@@ -1,0 +1,25 @@
+# Compiled binaries
+*.exe
+*.o
+*.out
+compressionDecompression
+
+# Compressed output files (binary, generated at runtime)
+*--huffman
+*--lzw
+
+# Decompressed output text files (generated at runtime)
+*--huffman-to-txt.txt
+*--lzw-to-txt.txt
+
+# History log (generated at runtime)
+History.txt
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp

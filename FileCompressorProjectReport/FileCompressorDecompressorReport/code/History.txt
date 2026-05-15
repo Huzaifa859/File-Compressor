@@ -1,0 +1,8 @@
+compress myfile.txt to myfile--luffman.bin 41.353127
+decompress myfile--huffman.bin to myfile--huffman-to-txt.txt 41.399616
+compress myfile.txt to myfile--lzw.bin 13.882593
+decompress myfile--lzw.bin to myfile--lzw-to-txt.txt 13.765320
+compress hello.txt to hello--luffman.bin 33.830105
+decompress hello--huffman.bin to hello--huffman-to-txt.txt 34.075726
+compress hello.txt to hello--lzw.bin -2.943368
+decompress hello--lzw.bin to hello--lzw-to-txt.txt -2.981737
